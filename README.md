@@ -47,6 +47,8 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.s
 - Banco de dados
 - Backend
 - Estudos e desafios de lógica
+- web scraper selenium
+
 
 ---
 
